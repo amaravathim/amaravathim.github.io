@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Amaravathi Marimuthu, Java Full Stack Developer and Technology Analyst.">
+  <title>Amaravathi Marimuthu | Java Full Stack Developer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f8fc;
+      color: #202b3c;
+      line-height: 1.7;
+    }
+    header {
+      background: #101b35;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    header strong { font-size: 21px; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #f4c76b; }
+    .hero {
+      background: linear-gradient(120deg, #101b35, #263d68);
+      color: white;
+      padding: 85px 8%;
+    }
+    .hero-content { max-width: 850px; }
+    .hero .eyebrow { color: #f4c76b; font-weight: bold; }
+    h1 { font-size: clamp(35px, 6vw, 55px); line-height: 1.2; margin: 15px 0; }
+    .hero p { max-width: 680px; color: #e0e7f3; }
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 22px;
+      border-radius: 6px;
+      background: #f4c76b;
+      color: #17233d;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 65px 8%; }
+    .section-title { font-size: 29px; margin-bottom: 25px; color: #152342; }
+    .about, .experience, .skills, .education {
+      max-width: 1050px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 22px rgba(20,35,65,.06);
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+    .project-card {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 5px 22px rgba(20,35,65,.06);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .project-card h3 { color: #172b50; margin-bottom: 10px; }
+    .project-card p { font-size: 14px; margin-bottom: 12px; }
+    .project-card .tech { color: #64748b; font-size: 13px; }
+    .project-card a {
+      margin-top: auto;
+      padding-top: 15px;
+      color: #1d5db5;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .project-card a:hover { text-decoration: underline; }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 12px; }
+    .skills-list span {
+      background: #e8eef9;
+      color: #1d355f;
+      padding: 9px 15px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+    .muted { color: #64748b; }
+    footer {
+      background: #101b35;
+      color: white;
+      text-align: center;
+      padding: 28px 8%;
+    }
+    footer a { color: #f4c76b; }
+    @media (max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav { gap: 12px; }
+      section { padding: 45px 5%; }
+      .hero { padding: 65px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <strong>Amaravathi Marimuthu</strong>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">JAVA FULL STACK DEVELOPER</p>
+      <h1>Hello, I'm Amaravathi.</h1>
+      <p>
+        Technology Analyst with 6+ years of prior IT experience
+        in Java development. Skilled in Java, Spring, Hibernate,
+        SQL and frontend technologies, with knowledge of Spring Boot.
+        Currently building responsive web projects and refreshing
+        full-stack development skills.
+      </p>
+      <a class="button" href="#projects">Explore My Projects</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>
+          I am a Computer Science engineering graduate with professional
+          experience at Infosys, HCL Technologies and other IT organizations.
+          My background includes Java application development, web technologies,
+          database integration, coding, code reviews and unit testing.
+        </p>
+        <p style="margin-top:12px">
+          After a career break for family responsibilities, I am actively
+          refreshing my technical skills and developing web projects.
+          I am interested in remote Java and Full Stack Developer opportunities.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="card">
+        <div class="skills-list">
+          <span>Java</span>
+          <span>Spring</span>
+          <span>Spring Boot</span>
+          <span>Hibernate</span>
+          <span>SQL</span>
+          <span>MySQL</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>JSP</span>
+          <span>Servlets</span>
+          <span>Struts</span>
+          <span>JDBC</span>
+          <span>GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="experience">
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="card">
+        <h3>Technology Analyst – Infosys Limited</h3>
+        <p class="muted">July 2012 – February 2014</p>
+        <p>Java application development, code reviews, unit testing and enterprise project delivery.</p>
+        <hr style="margin:20px 0;border:0;border-top:1px solid #e5e7eb">
+        <h3>Lead Engineer – HCL Technologies</h3>
+        <p class="muted">December 2006 – May 2010</p>
+        <p>Software development and enterprise application project work.</p>
+        <hr style="margin:20px 0;border:0;border-top:1px solid #e5e7eb">
+        <h3>Earlier Experience</h3>
+        <p>Associate Consultant – i-flex Solutions Limited (July 2006 – November 2006)</p>
+        <p>Software Engineer – Zeetaa Business Solutions (October 2005 – July 2006)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <h3>Sweet Crumbs Store</h3>
+        <p>A bakery and store-themed e-commerce frontend template with responsive page layouts.</p>
+        <p class="tech">HTML · CSS</p>
+        <a href="https://helpful-semolina-1a331f.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Demo ↗</a>
+      </article>
+
+      <article class="project-card">
+        <h3>UrbanVibe</h3>
+        <p>A fashion e-commerce frontend template featuring a modern storefront design.</p>
+        <p class="tech">HTML · CSS</p>
+        <a href="https://velvety-truffle-04ef80.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Demo ↗</a>
+      </article>
+
+      <article class="project-card">
+        <h3>BizNexa</h3>
+        <p>A multi-page digital agency website template with responsive layouts and interactive elements.</p>
+        <p class="tech">HTML · CSS · JavaScript</p>
+        <a href="https://neon-tiramisu-e3e573.netlify.app/" target="_blank" rel="noopener noreferrer">View Live Demo ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="education">
+      <h2 class="section-title">Education & Certifications</h2>
+      <div class="card">
+        <h3>B.E. / B.Tech – Computer Science Engineering</h3>
+        <p>SSN College of Engineering, University of Madras, Chennai · 2004</p>
+        <br>
+        <h3>Certifications</h3>
+        <p>Sun Certified Programmer for Java Platform Standard Edition 5.0 (SCJP)</p>
+        <p>Sun Certified Web Component Developer for Java Platform Enterprise Edition 5 (SCWCD)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="about">
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="card">
+        <p>I am interested in remote Java and Full Stack Developer opportunities.</p>
+        <p style="margin-top:12px">
+          GitHub:
+          <a href="https://github.com/amaravathim" target="_blank" rel="noopener noreferrer">github.com/amaravathim</a>
+        </p>
+        <p>Email: <a href="mailto:amaravathi.m@gmail.com">amaravathi.m@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Amaravathi Marimuthu · Java Full Stack Developer</p>
+</footer>
+
+</body>
+</html>
